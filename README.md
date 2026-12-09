@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/sahith-122/leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0504-base-7](https://github.com/sahith-122/leetcode/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/sahith-122/leetcode/tree/master/0520-detect-capital) |
+| [0541-reverse-string-ii](https://github.com/sahith-122/leetcode/tree/master/0541-reverse-string-ii) |
 | [0657-robot-return-to-origin](https://github.com/sahith-122/leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/sahith-122/leetcode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/sahith-122/leetcode/tree/master/0796-rotate-string) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/sahith-122/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sahith-122/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/sahith-122/leetcode/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/sahith-122/leetcode/tree/master/0541-reverse-string-ii) |
 | [0905-sort-array-by-parity](https://github.com/sahith-122/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/sahith-122/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/sahith-122/leetcode/tree/master/1089-duplicate-zeros) |
