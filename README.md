@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/sahith-122/leetcode/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/sahith-122/leetcode/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/sahith-122/leetcode/tree/master/0819-most-common-word) |
+| [0824-goat-latin](https://github.com/sahith-122/leetcode/tree/master/0824-goat-latin) |
 | [0859-buddy-strings](https://github.com/sahith-122/leetcode/tree/master/0859-buddy-strings) |
 | [2418-sort-the-people](https://github.com/sahith-122/leetcode/tree/master/2418-sort-the-people) |
 ## Bit Manipulation
